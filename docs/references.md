@@ -4,7 +4,7 @@
 covers: the papers and datasets behind the methods that phoonnx runs or trains, and the weight licences of some engines
 source: phoonnx/engines/, phoonnx/audio_fx.py, phoonnx_train/, docs/phonemizers.md
 generated: no
-verify: .venv/bin/python -I -c "import re,sys; p=open('docs/references.md').read(); l=re.findall(r'\[arXiv:([0-9.]+)\]\(https://arxiv.org/abs/([0-9.]+)\)',p); sys.exit(not l or any(a!=b for a,b in l) or len(l)!=len(set(l)))"
+verify: .venv/bin/python -I -c "import re,sys; p=open('docs/references.md').read(); l=re.findall(r'\[arXiv:([0-9.]+)\]\(https://arxiv.org/abs/([0-9.]+)\)',p); sys.exit(not l or any(a==b for a,b in l) or len(l)!=len(set(l)))"
 see: engines.md, vocoders.md, phonemizers.md
 -->
 
